@@ -179,6 +179,7 @@ export function Simulator() {
   useEffect(() => {
     const etat = decoderEtat(window.location.search);
     if (etat) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- une seule fois, après montage
       setCapacites(etat.capacites);
       setDemande(etat.demande);
     }
